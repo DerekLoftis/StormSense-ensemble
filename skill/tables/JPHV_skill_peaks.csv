@@ -1,0 +1,8 @@
+forecast,period,ss_skill,high_waters,peak_error_ft,peak_abs_error_ft,timing_error_min,timing_abs_error_min,action_hit,action_miss,action_fa,minor_hit,minor_miss,minor_fa,moderate_hit,moderate_miss,moderate_fa,major_hit,major_miss,major_fa
+StormSense model (uncorrected),0-72 h,0.812,246,-0.095,0.435,10,34,47,2,7,26,11,3,12,0,0,3,9,0
+StormSense model,0-72 h,0.812,246,-0.09,0.435,10,33,47,2,7,26,11,3,12,0,1,3,9,0
+StormSense Latest (published),0-72 h,0.812,246,-0.09,0.436,10,33,47,2,7,26,11,3,12,0,1,3,9,0
+NWS official forecast,0-48 h,0.796,165,-0.127,0.505,11,37,27,6,8,17,8,3,8,0,1,3,5,0
+Tide + persistence,0-72 h,0.761,246,-0.114,0.734,2,32,12,37,11,6,31,3,2,10,3,1,11,0
+Astronomical tide only,0-72 h,0.731,246,-0.235,0.771,2,33,0,49,0,0,37,0,0,12,0,0,12,0
+NWS P-ETSS,0-66 h,0.401,229,-0.141,0.468,-152,168,38,7,2,26,8,0,11,0,1,10,1,1
