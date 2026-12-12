@@ -1,0 +1,3620 @@
+{
+ "updated": "2026-12-12 12:21 UTC",
+ "default": "petss",
+ "bands_h": [
+  "0-12",
+  "12-36",
+  "36-72"
+ ],
+ "rule": "Per station and lead band (hours after the last observation), the member with the best recent skill S = 0.25[R2 + e^(-|Bias|/sd) + e^(-MAE/sd) + e^(-RMSE/sd)] (mean over 10 days, weighted exp(-age/3 d)); it must lead the current pick by 0.01 for 2 updates running. P-ETSS until 7 days of verified runs exist and the member has 12 scores; Tidewatch, the baseline and the tide alone are never picked; stations whose archived observations were another gauge's (CRAM, NSWV, USAR, USBB, USCB, USNR, USSC) stay on P-ETSS.",
+ "names": {
+  "primary": "StormSense Latest (published)",
+  "stormsense": "StormSense model",
+  "stormsense_raw": "StormSense model (uncorrected)",
+  "petss": "NWS P-ETSS",
+  "stofs2d": "NOAA STOFS-2D-Global",
+  "stofs3d": "NOAA STOFS-3D-Atlantic",
+  "cbofs": "NOAA CBOFS",
+  "nwm_short": "NWM coastal (short range)",
+  "nwm_medium": "NWM coastal (medium range)",
+  "etss": "NWS ETSS",
+  "psurge": "NHC P-Surge (50%)",
+  "nws": "NWS official forecast",
+  "tidewatch": "VIMS Tidewatch",
+  "baseline": "Tide + persistence",
+  "tide": "Astronomical tide only"
+ },
+ "stations": {
+  "ALEV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T12Z",
+    "ready": true,
+    "skill": 0.813,
+    "leader": "stormsense",
+    "leader_skill": 0.813,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-06T06Z",
+    "ready": true,
+    "skill": 0.801,
+    "leader": "petss",
+    "leader_skill": 0.803,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-30T12Z",
+    "ready": true,
+    "skill": 0.782,
+    "leader": "petss",
+    "leader_skill": 0.782,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "ARPV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.255,
+    "leader": "stormsense",
+    "leader_skill": 0.255,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-12-11T06Z",
+    "ready": true,
+    "skill": 0.216,
+    "leader": "petss",
+    "leader_skill": 0.216,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.24,
+    "leader": "stormsense",
+    "leader_skill": 0.24,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "AXTV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T12Z",
+    "ready": true,
+    "skill": 0.874,
+    "leader": "stormsense",
+    "leader_skill": 0.874,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-01T18Z",
+    "ready": true,
+    "skill": 0.865,
+    "leader": "stormsense",
+    "leader_skill": 0.865,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.832,
+    "leader": "stormsense",
+    "leader_skill": 0.832,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BBIV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.801,
+    "leader": "stormsense",
+    "leader_skill": 0.801,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-19T06Z",
+    "ready": true,
+    "skill": 0.743,
+    "leader": "stormsense",
+    "leader_skill": 0.743,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-30T12Z",
+    "ready": true,
+    "skill": 0.73,
+    "leader": "stormsense",
+    "leader_skill": 0.73,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BCMV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.858,
+    "leader": "stormsense",
+    "leader_skill": 0.858,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.78,
+    "leader": "stormsense",
+    "leader_skill": 0.78,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-19T12Z",
+    "ready": true,
+    "skill": 0.778,
+    "leader": "stormsense",
+    "leader_skill": 0.778,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BISH": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-01T18Z",
+    "ready": true,
+    "skill": 0.88,
+    "leader": "stormsense",
+    "leader_skill": 0.88,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-04T06Z",
+    "ready": true,
+    "skill": 0.855,
+    "leader": "stofs2d",
+    "leader_skill": 0.856,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T00Z",
+    "ready": true,
+    "skill": 0.865,
+    "leader": "stormsense",
+    "leader_skill": 0.865,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BKNV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.841,
+    "leader": "stormsense",
+    "leader_skill": 0.841,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nwm_medium",
+    "since": "2026-12-05T06Z",
+    "ready": true,
+    "skill": 0.815,
+    "leader": "stormsense",
+    "leader_skill": 0.816,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nwm_medium",
+    "since": "2026-12-07T00Z",
+    "ready": true,
+    "skill": 0.799,
+    "leader": "stormsense",
+    "leader_skill": 0.805,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BLDM": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.855,
+    "leader": "petss",
+    "leader_skill": 0.855,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.825,
+    "leader": "petss",
+    "leader_skill": 0.825,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.817,
+    "leader": "petss",
+    "leader_skill": 0.817,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BLYV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-13T18Z",
+    "ready": true,
+    "skill": 0.895,
+    "leader": "stormsense",
+    "leader_skill": 0.895,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-25T12Z",
+    "ready": true,
+    "skill": 0.844,
+    "leader": "petss",
+    "leader_skill": 0.849,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-25T12Z",
+    "ready": true,
+    "skill": 0.85,
+    "leader": "stormsense",
+    "leader_skill": 0.85,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BMCV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.88,
+    "leader": "stormsense",
+    "leader_skill": 0.88,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-24T18Z",
+    "ready": true,
+    "skill": 0.838,
+    "leader": "stormsense",
+    "leader_skill": 0.838,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-24T18Z",
+    "ready": true,
+    "skill": 0.848,
+    "leader": "stormsense",
+    "leader_skill": 0.848,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BPAD": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.852,
+    "leader": "petss",
+    "leader_skill": 0.852,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-30T12Z",
+    "ready": true,
+    "skill": 0.835,
+    "leader": "petss",
+    "leader_skill": 0.835,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-30T06Z",
+    "ready": true,
+    "skill": 0.838,
+    "leader": "petss",
+    "leader_skill": 0.838,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "BRDH": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "cbofs",
+    "since": "2026-12-08T18Z",
+    "ready": true,
+    "skill": 0.831,
+    "leader": "stormsense",
+    "leader_skill": 0.839,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-05T12Z",
+    "ready": true,
+    "skill": 0.809,
+    "leader": "stormsense",
+    "leader_skill": 0.809,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CBBT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.929,
+    "leader": "stormsense",
+    "leader_skill": 0.929,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-13T06Z",
+    "ready": true,
+    "skill": 0.925,
+    "leader": "stormsense",
+    "leader_skill": 0.925,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T06Z",
+    "ready": true,
+    "skill": 0.908,
+    "leader": "stormsense",
+    "leader_skill": 0.908,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CHIV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.863,
+    "leader": "stormsense",
+    "leader_skill": 0.863,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-23T00Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-23T12Z",
+    "ready": true,
+    "skill": 0.882,
+    "leader": "stormsense",
+    "leader_skill": 0.882,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CHVM": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.658,
+    "leader": "petss",
+    "leader_skill": 0.658,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.558,
+    "leader": "stofs2d",
+    "leader_skill": 0.559,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stofs2d",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.574,
+    "leader": "stofs2d",
+    "leader_skill": 0.574,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CNRC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.733,
+    "leader": "stormsense",
+    "leader_skill": 0.733,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.737,
+    "leader": "stormsense",
+    "leader_skill": 0.737,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.727,
+    "leader": "stormsense",
+    "leader_skill": 0.727,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CRAM": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-12-05T12Z",
+    "ready": false,
+    "skill": 0.505,
+    "leader": "stormsense",
+    "leader_skill": 0.822,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-12-05T12Z",
+    "ready": false,
+    "skill": 0.491,
+    "leader": "stormsense",
+    "leader_skill": 0.76,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-12-05T12Z",
+    "ready": false,
+    "skill": 0.497,
+    "leader": "stormsense",
+    "leader_skill": 0.827,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "CRSM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.876,
+    "leader": "stormsense",
+    "leader_skill": 0.876,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-24T06Z",
+    "ready": true,
+    "skill": 0.843,
+    "leader": "stormsense",
+    "leader_skill": 0.843,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T00Z",
+    "ready": true,
+    "skill": 0.829,
+    "leader": "stormsense",
+    "leader_skill": 0.829,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "DAHL": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.896,
+    "leader": "stormsense",
+    "leader_skill": 0.896,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-02T00Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T00Z",
+    "ready": true,
+    "skill": 0.816,
+    "leader": "stormsense",
+    "leader_skill": 0.816,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "DPCV": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.878,
+    "leader": "petss",
+    "leader_skill": 0.878,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.852,
+    "leader": "stormsense",
+    "leader_skill": 0.852,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-28T18Z",
+    "ready": true,
+    "skill": 0.846,
+    "leader": "stormsense",
+    "leader_skill": 0.846,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "ELGV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.907,
+    "leader": "stormsense",
+    "leader_skill": 0.907,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-11-30T18Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "nws",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.847,
+    "leader": "stormsense",
+    "leader_skill": 0.847,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "ELZV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.908,
+    "leader": "stormsense",
+    "leader_skill": 0.908,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-05T06Z",
+    "ready": true,
+    "skill": 0.877,
+    "leader": "nws",
+    "leader_skill": 0.877,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nws",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.854,
+    "leader": "stormsense",
+    "leader_skill": 0.855,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "EREV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.863,
+    "leader": "stormsense",
+    "leader_skill": 0.863,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.811,
+    "leader": "stormsense",
+    "leader_skill": 0.811,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.827,
+    "leader": "stormsense",
+    "leader_skill": 0.827,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "EZMV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.917,
+    "leader": "stormsense",
+    "leader_skill": 0.917,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-30T00Z",
+    "ready": true,
+    "skill": 0.893,
+    "leader": "stormsense",
+    "leader_skill": 0.893,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.874,
+    "leader": "stormsense",
+    "leader_skill": 0.874,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "FEDV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.687,
+    "leader": "stormsense",
+    "leader_skill": 0.687,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.596,
+    "leader": "stormsense",
+    "leader_skill": 0.596,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.587,
+    "leader": "stormsense",
+    "leader_skill": 0.587,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "FTMV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.914,
+    "leader": "stormsense",
+    "leader_skill": 0.914,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-18T00Z",
+    "ready": true,
+    "skill": 0.881,
+    "leader": "stormsense",
+    "leader_skill": 0.881,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nwm_medium",
+    "since": "2026-12-09T00Z",
+    "ready": true,
+    "skill": 0.85,
+    "leader": "stormsense",
+    "leader_skill": 0.86,
+    "challenger": "stormsense",
+    "challenger_updates": 1
+   }
+  },
+  "GTND": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-02T06Z",
+    "ready": true,
+    "skill": 0.843,
+    "leader": "petss",
+    "leader_skill": 0.851,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-04T06Z",
+    "ready": true,
+    "skill": 0.846,
+    "leader": "stormsense",
+    "leader_skill": 0.846,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-07T18Z",
+    "ready": true,
+    "skill": 0.833,
+    "leader": "petss",
+    "leader_skill": 0.845,
+    "challenger": "petss",
+    "challenger_updates": 1
+   }
+  },
+  "HHMH": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.801,
+    "leader": "stormsense",
+    "leader_skill": 0.801,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.754,
+    "leader": "stormsense",
+    "leader_skill": 0.754,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.756,
+    "leader": "stormsense",
+    "leader_skill": 0.756,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HMNV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.891,
+    "leader": "stormsense",
+    "leader_skill": 0.891,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nwm_medium",
+    "since": "2026-12-07T18Z",
+    "ready": true,
+    "skill": 0.859,
+    "leader": "stormsense",
+    "leader_skill": 0.866,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nwm_medium",
+    "since": "2026-12-07T00Z",
+    "ready": true,
+    "skill": 0.85,
+    "leader": "nwm_medium",
+    "leader_skill": 0.85,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HPKV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T18Z",
+    "ready": true,
+    "skill": 0.692,
+    "leader": "stormsense",
+    "leader_skill": 0.692,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T12Z",
+    "ready": true,
+    "skill": 0.734,
+    "leader": "stormsense",
+    "leader_skill": 0.734,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.703,
+    "leader": "stormsense",
+    "leader_skill": 0.703,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HPPV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-02T06Z",
+    "ready": true,
+    "skill": 0.877,
+    "leader": "stormsense",
+    "leader_skill": 0.877,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-06T18Z",
+    "ready": true,
+    "skill": 0.837,
+    "leader": "stormsense",
+    "leader_skill": 0.837,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-08T00Z",
+    "ready": true,
+    "skill": 0.834,
+    "leader": "stormsense",
+    "leader_skill": 0.834,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRBB": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.884,
+    "leader": "petss",
+    "leader_skill": 0.884,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.856,
+    "leader": "petss",
+    "leader_skill": 0.856,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.843,
+    "leader": "petss",
+    "leader_skill": 0.848,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRBF": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.871,
+    "leader": "stormsense",
+    "leader_skill": 0.871,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.846,
+    "leader": "stormsense",
+    "leader_skill": 0.846,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.842,
+    "leader": "petss",
+    "leader_skill": 0.845,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRBT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T12Z",
+    "ready": true,
+    "skill": 0.84,
+    "leader": "stormsense",
+    "leader_skill": 0.84,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.803,
+    "leader": "stormsense",
+    "leader_skill": 0.803,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.805,
+    "leader": "stormsense",
+    "leader_skill": 0.805,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRCS": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.831,
+    "leader": "stormsense",
+    "leader_skill": 0.831,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.799,
+    "leader": "stormsense",
+    "leader_skill": 0.799,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.8,
+    "leader": "stormsense",
+    "leader_skill": 0.8,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRDP": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T12Z",
+    "ready": true,
+    "skill": 0.882,
+    "leader": "stormsense",
+    "leader_skill": 0.882,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.853,
+    "leader": "stormsense",
+    "leader_skill": 0.853,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.839,
+    "leader": "stormsense",
+    "leader_skill": 0.839,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HREC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.75,
+    "leader": "stormsense",
+    "leader_skill": 0.75,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.645,
+    "leader": "stormsense",
+    "leader_skill": 0.645,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.685,
+    "leader": "stormsense",
+    "leader_skill": 0.685,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRLY": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.799,
+    "leader": "stormsense",
+    "leader_skill": 0.799,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.757,
+    "leader": "stormsense",
+    "leader_skill": 0.757,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.741,
+    "leader": "stormsense",
+    "leader_skill": 0.741,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRNW": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.825,
+    "leader": "stormsense",
+    "leader_skill": 0.825,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.797,
+    "leader": "stormsense",
+    "leader_skill": 0.797,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.789,
+    "leader": "stormsense",
+    "leader_skill": 0.789,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRSP": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.766,
+    "leader": "stormsense",
+    "leader_skill": 0.766,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.706,
+    "leader": "stormsense",
+    "leader_skill": 0.706,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.691,
+    "leader": "stormsense",
+    "leader_skill": 0.691,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRSW": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.764,
+    "leader": "stormsense",
+    "leader_skill": 0.764,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.672,
+    "leader": "stormsense",
+    "leader_skill": 0.672,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.629,
+    "leader": "stormsense",
+    "leader_skill": 0.629,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "HRWC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.822,
+    "leader": "stormsense",
+    "leader_skill": 0.822,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.776,
+    "leader": "stormsense",
+    "leader_skill": 0.776,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.767,
+    "leader": "stormsense",
+    "leader_skill": 0.767,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "IHDM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-09T00Z",
+    "ready": true,
+    "skill": 0.83,
+    "leader": "stormsense",
+    "leader_skill": 0.83,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T18Z",
+    "ready": true,
+    "skill": 0.831,
+    "leader": "stormsense",
+    "leader_skill": 0.831,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T18Z",
+    "ready": true,
+    "skill": 0.772,
+    "leader": "stormsense",
+    "leader_skill": 0.772,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "JLMV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.88,
+    "leader": "stormsense",
+    "leader_skill": 0.88,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.845,
+    "leader": "stormsense",
+    "leader_skill": 0.845,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-20T06Z",
+    "ready": true,
+    "skill": 0.839,
+    "leader": "stormsense",
+    "leader_skill": 0.839,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "JPHV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-11T06Z",
+    "ready": true,
+    "skill": 0.846,
+    "leader": "stormsense",
+    "leader_skill": 0.846,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-11T18Z",
+    "ready": true,
+    "skill": 0.806,
+    "leader": "stormsense",
+    "leader_skill": 0.814,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.83,
+    "leader": "stormsense",
+    "leader_skill": 0.83,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "JSFV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.883,
+    "leader": "stormsense",
+    "leader_skill": 0.883,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stofs2d",
+    "since": "2026-12-10T00Z",
+    "ready": true,
+    "skill": 0.863,
+    "leader": "stofs2d",
+    "leader_skill": 0.863,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stofs2d",
+    "since": "2026-12-08T18Z",
+    "ready": true,
+    "skill": 0.823,
+    "leader": "stormsense",
+    "leader_skill": 0.833,
+    "challenger": "stormsense",
+    "challenger_updates": 1
+   }
+  },
+  "KIPT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.928,
+    "leader": "stormsense",
+    "leader_skill": 0.928,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-30T00Z",
+    "ready": true,
+    "skill": 0.91,
+    "leader": "stormsense",
+    "leader_skill": 0.91,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.899,
+    "leader": "stormsense",
+    "leader_skill": 0.899,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "KMNV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-14T12Z",
+    "ready": true,
+    "skill": 0.883,
+    "leader": "stormsense",
+    "leader_skill": 0.883,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-25T00Z",
+    "ready": true,
+    "skill": 0.841,
+    "leader": "stormsense",
+    "leader_skill": 0.841,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-25T12Z",
+    "ready": true,
+    "skill": 0.832,
+    "leader": "stormsense",
+    "leader_skill": 0.832,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LABV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.862,
+    "leader": "stormsense",
+    "leader_skill": 0.862,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.783,
+    "leader": "stormsense",
+    "leader_skill": 0.783,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T18Z",
+    "ready": true,
+    "skill": 0.772,
+    "leader": "stormsense",
+    "leader_skill": 0.772,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LCEV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-27T18Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-03T18Z",
+    "ready": true,
+    "skill": 0.829,
+    "leader": "nws",
+    "leader_skill": 0.829,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nws",
+    "since": "2026-12-11T06Z",
+    "ready": true,
+    "skill": 0.804,
+    "leader": "stormsense",
+    "leader_skill": 0.806,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LENM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.409,
+    "leader": "stormsense",
+    "leader_skill": 0.409,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.227,
+    "leader": "stormsense",
+    "leader_skill": 0.227,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-05T00Z",
+    "ready": true,
+    "skill": 0.225,
+    "leader": "stormsense",
+    "leader_skill": 0.225,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LEWI": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.879,
+    "leader": "stormsense",
+    "leader_skill": 0.879,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stofs2d",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.846,
+    "leader": "stormsense",
+    "leader_skill": 0.849,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stofs2d",
+    "since": "2026-12-07T00Z",
+    "ready": true,
+    "skill": 0.811,
+    "leader": "stormsense",
+    "leader_skill": 0.825,
+    "challenger": "stormsense",
+    "challenger_updates": 1
+   }
+  },
+  "LHNV": {
+   "0-12": {
+    "member": "nws",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.835,
+    "leader": "nws",
+    "leader_skill": 0.835,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.845,
+    "leader": "nws",
+    "leader_skill": 0.845,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nws",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.848,
+    "leader": "nws",
+    "leader_skill": 0.848,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LONV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.882,
+    "leader": "stormsense",
+    "leader_skill": 0.882,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-04T00Z",
+    "ready": true,
+    "skill": 0.848,
+    "leader": "stormsense",
+    "leader_skill": 0.848,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-24T12Z",
+    "ready": true,
+    "skill": 0.835,
+    "leader": "stormsense",
+    "leader_skill": 0.835,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LRBV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.901,
+    "leader": "stormsense",
+    "leader_skill": 0.901,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-18T18Z",
+    "ready": true,
+    "skill": 0.883,
+    "leader": "stormsense",
+    "leader_skill": 0.883,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-07T00Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LSPV": {
+   "0-12": {
+    "member": "stofs2d",
+    "since": "2026-11-30T00Z",
+    "ready": true,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "LTCV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.831,
+    "leader": "stormsense",
+    "leader_skill": 0.831,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-30T12Z",
+    "ready": true,
+    "skill": 0.761,
+    "leader": "stormsense",
+    "leader_skill": 0.761,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T12Z",
+    "ready": true,
+    "skill": 0.739,
+    "leader": "stormsense",
+    "leader_skill": 0.739,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "MNPT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-28T12Z",
+    "ready": true,
+    "skill": 0.916,
+    "leader": "stormsense",
+    "leader_skill": 0.916,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-29T00Z",
+    "ready": true,
+    "skill": 0.897,
+    "leader": "stormsense",
+    "leader_skill": 0.897,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.884,
+    "leader": "stormsense",
+    "leader_skill": 0.884,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NMCV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.853,
+    "leader": "stormsense",
+    "leader_skill": 0.853,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-24T12Z",
+    "ready": true,
+    "skill": 0.822,
+    "leader": "stormsense",
+    "leader_skill": 0.822,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nwm_medium",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.785,
+    "leader": "stormsense",
+    "leader_skill": 0.799,
+    "challenger": "stormsense",
+    "challenger_updates": 1
+   }
+  },
+  "NMDV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.85,
+    "leader": "stormsense",
+    "leader_skill": 0.85,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.838,
+    "leader": "stormsense",
+    "leader_skill": 0.838,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-20T18Z",
+    "ready": true,
+    "skill": 0.833,
+    "leader": "stormsense",
+    "leader_skill": 0.833,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NPHP": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.865,
+    "leader": "stormsense",
+    "leader_skill": 0.865,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.836,
+    "leader": "stormsense",
+    "leader_skill": 0.836,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.83,
+    "leader": "stormsense",
+    "leader_skill": 0.83,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NPLC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.887,
+    "leader": "stormsense",
+    "leader_skill": 0.887,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.812,
+    "leader": "stormsense",
+    "leader_skill": 0.812,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.799,
+    "leader": "stormsense",
+    "leader_skill": 0.799,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NPSC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.866,
+    "leader": "stormsense",
+    "leader_skill": 0.866,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.818,
+    "leader": "stormsense",
+    "leader_skill": 0.818,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.737,
+    "leader": "stormsense",
+    "leader_skill": 0.742,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NPSK": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.868,
+    "leader": "stormsense",
+    "leader_skill": 0.868,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.796,
+    "leader": "stormsense",
+    "leader_skill": 0.796,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.79,
+    "leader": "stormsense",
+    "leader_skill": 0.79,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NPSR": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.819,
+    "leader": "stormsense",
+    "leader_skill": 0.819,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.809,
+    "leader": "stormsense",
+    "leader_skill": 0.809,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NRSV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-28T12Z",
+    "ready": true,
+    "skill": 0.902,
+    "leader": "stormsense",
+    "leader_skill": 0.902,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.895,
+    "leader": "stormsense",
+    "leader_skill": 0.895,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.89,
+    "leader": "stormsense",
+    "leader_skill": 0.89,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "NSWV": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.782,
+    "leader": "stormsense",
+    "leader_skill": 0.868,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.742,
+    "leader": "stormsense",
+    "leader_skill": 0.831,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.746,
+    "leader": "stormsense",
+    "leader_skill": 0.826,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "ONAV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.821,
+    "leader": "stormsense",
+    "leader_skill": 0.821,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-24T12Z",
+    "ready": true,
+    "skill": 0.757,
+    "leader": "stormsense",
+    "leader_skill": 0.757,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-26T00Z",
+    "ready": true,
+    "skill": 0.748,
+    "leader": "stormsense",
+    "leader_skill": 0.748,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "PCCV": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.889,
+    "leader": "petss",
+    "leader_skill": 0.889,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.857,
+    "leader": "petss",
+    "leader_skill": 0.857,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.843,
+    "leader": "petss",
+    "leader_skill": 0.847,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "PRLL": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-09T00Z",
+    "ready": true,
+    "skill": 0.799,
+    "leader": "stormsense",
+    "leader_skill": 0.799,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T00Z",
+    "ready": true,
+    "skill": 0.672,
+    "leader": "stormsense",
+    "leader_skill": 0.672,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-12-05T12Z",
+    "ready": false,
+    "skill": 0.393,
+    "leader": "stormsense",
+    "leader_skill": 0.832,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "PRTV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.875,
+    "leader": "stormsense",
+    "leader_skill": 0.875,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-05T12Z",
+    "ready": true,
+    "skill": 0.827,
+    "leader": "stormsense",
+    "leader_skill": 0.827,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T00Z",
+    "ready": true,
+    "skill": 0.794,
+    "leader": "stormsense",
+    "leader_skill": 0.794,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "RAPV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-04T18Z",
+    "ready": true,
+    "skill": 0.831,
+    "leader": "stormsense",
+    "leader_skill": 0.831,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-30T18Z",
+    "ready": true,
+    "skill": 0.819,
+    "leader": "stormsense",
+    "leader_skill": 0.819,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T00Z",
+    "ready": true,
+    "skill": 0.808,
+    "leader": "stormsense",
+    "leader_skill": 0.808,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "RESV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.873,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.793,
+    "leader": "stormsense",
+    "leader_skill": 0.793,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.792,
+    "leader": "stormsense",
+    "leader_skill": 0.792,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "RGIV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.807,
+    "leader": "stormsense",
+    "leader_skill": 0.807,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.777,
+    "leader": "stormsense",
+    "leader_skill": 0.777,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.68,
+    "leader": "petss",
+    "leader_skill": 0.68,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "RICV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-25T18Z",
+    "ready": true,
+    "skill": 0.863,
+    "leader": "stormsense",
+    "leader_skill": 0.863,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-28T18Z",
+    "ready": true,
+    "skill": 0.808,
+    "leader": "stormsense",
+    "leader_skill": 0.808,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-01T12Z",
+    "ready": true,
+    "skill": 0.767,
+    "leader": "stormsense",
+    "leader_skill": 0.767,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "RPLP": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-08T18Z",
+    "ready": true,
+    "skill": 0.771,
+    "leader": "stormsense",
+    "leader_skill": 0.771,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T12Z",
+    "ready": true,
+    "skill": 0.723,
+    "leader": "stormsense",
+    "leader_skill": 0.723,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-11T06Z",
+    "ready": true,
+    "skill": 0.737,
+    "leader": "stormsense",
+    "leader_skill": 0.737,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SAXV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-26T18Z",
+    "ready": true,
+    "skill": 0.895,
+    "leader": "stormsense",
+    "leader_skill": 0.895,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-02T06Z",
+    "ready": true,
+    "skill": 0.871,
+    "leader": "stormsense",
+    "leader_skill": 0.871,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.86,
+    "leader": "stormsense",
+    "leader_skill": 0.86,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SGSM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-02T12Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stofs2d",
+    "since": "2026-12-05T06Z",
+    "ready": true,
+    "skill": 0.856,
+    "leader": "stormsense",
+    "leader_skill": 0.86,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stofs2d",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.798,
+    "leader": "stofs2d",
+    "leader_skill": 0.798,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SLIM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.864,
+    "leader": "stormsense",
+    "leader_skill": 0.864,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-05T00Z",
+    "ready": true,
+    "skill": 0.84,
+    "leader": "stormsense",
+    "leader_skill": 0.84,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.812,
+    "leader": "stormsense",
+    "leader_skill": 0.812,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SLRV": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.887,
+    "leader": "petss",
+    "leader_skill": 0.887,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": true,
+    "skill": 0.853,
+    "leader": "petss",
+    "leader_skill": 0.853,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.832,
+    "leader": "petss",
+    "leader_skill": 0.839,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SMSV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-26T00Z",
+    "ready": true,
+    "skill": 0.886,
+    "leader": "stormsense",
+    "leader_skill": 0.886,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-25T00Z",
+    "ready": true,
+    "skill": 0.844,
+    "leader": "stormsense",
+    "leader_skill": 0.844,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-12T06Z",
+    "ready": true,
+    "skill": 0.828,
+    "leader": "stormsense",
+    "leader_skill": 0.828,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "SWPT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.926,
+    "leader": "stormsense",
+    "leader_skill": 0.926,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T12Z",
+    "ready": true,
+    "skill": 0.907,
+    "leader": "stormsense",
+    "leader_skill": 0.907,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T06Z",
+    "ready": true,
+    "skill": 0.888,
+    "leader": "stormsense",
+    "leader_skill": 0.888,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "THAV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.879,
+    "leader": "stormsense",
+    "leader_skill": 0.879,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.84,
+    "leader": "stormsense",
+    "leader_skill": 0.84,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "nwm_medium",
+    "since": "2026-12-06T18Z",
+    "ready": true,
+    "skill": 0.814,
+    "leader": "nwm_medium",
+    "leader_skill": 0.814,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "TPLD": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.86,
+    "leader": "stormsense",
+    "leader_skill": 0.86,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.825,
+    "leader": "stormsense",
+    "leader_skill": 0.825,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.833,
+    "leader": "stormsense",
+    "leader_skill": 0.833,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USAR": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.839,
+    "leader": "stormsense",
+    "leader_skill": 0.873,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.8,
+    "leader": "stormsense",
+    "leader_skill": 0.846,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.806,
+    "leader": "stormsense",
+    "leader_skill": 0.82,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USBB": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.278,
+    "leader": "nwm_medium",
+    "leader_skill": 0.448,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.34,
+    "leader": "nwm_medium",
+    "leader_skill": 0.733,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USCB": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.768,
+    "leader": "stormsense",
+    "leader_skill": 0.876,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.741,
+    "leader": "stormsense",
+    "leader_skill": 0.877,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.749,
+    "leader": "stormsense",
+    "leader_skill": 0.882,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USLN-X": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-11T12Z",
+    "ready": true,
+    "skill": 0.803,
+    "leader": "stormsense",
+    "leader_skill": 0.803,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-03T18Z",
+    "ready": true,
+    "skill": 0.697,
+    "leader": "stormsense",
+    "leader_skill": 0.697,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-12-08T00Z",
+    "ready": true,
+    "skill": 0.668,
+    "leader": "stormsense",
+    "leader_skill": 0.668,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USNR": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.606,
+    "leader": "stormsense",
+    "leader_skill": 0.847,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.627,
+    "leader": "stormsense",
+    "leader_skill": 0.828,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-12T12Z",
+    "ready": false,
+    "skill": 0.627,
+    "leader": "stormsense",
+    "leader_skill": 0.833,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "USSC": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.823,
+    "leader": "stormsense",
+    "leader_skill": 0.894,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.802,
+    "leader": "stormsense",
+    "leader_skill": 0.868,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": 0.805,
+    "leader": "stormsense",
+    "leader_skill": 0.855,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VACB": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.827,
+    "leader": "stormsense",
+    "leader_skill": 0.827,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.762,
+    "leader": "stormsense",
+    "leader_skill": 0.762,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.709,
+    "leader": "stormsense",
+    "leader_skill": 0.709,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VACL": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.803,
+    "leader": "stormsense",
+    "leader_skill": 0.803,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.735,
+    "leader": "stormsense",
+    "leader_skill": 0.735,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": true,
+    "skill": 0.725,
+    "leader": "stormsense",
+    "leader_skill": 0.73,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VALI": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.816,
+    "leader": "stormsense",
+    "leader_skill": 0.816,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.677,
+    "leader": "stormsense",
+    "leader_skill": 0.677,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T06Z",
+    "ready": true,
+    "skill": 0.742,
+    "leader": "stormsense",
+    "leader_skill": 0.742,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VALM": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.778,
+    "leader": "stormsense",
+    "leader_skill": 0.778,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.732,
+    "leader": "stormsense",
+    "leader_skill": 0.732,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.714,
+    "leader": "stormsense",
+    "leader_skill": 0.714,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VALR": {
+   "0-12": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-11-29T12Z",
+    "ready": false,
+    "skill": NaN,
+    "leader": NaN,
+    "leader_skill": NaN,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VASP": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.823,
+    "leader": "stormsense",
+    "leader_skill": 0.823,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.768,
+    "leader": "stormsense",
+    "leader_skill": 0.768,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.75,
+    "leader": "stormsense",
+    "leader_skill": 0.75,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VAWC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.853,
+    "leader": "stormsense",
+    "leader_skill": 0.853,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.797,
+    "leader": "stormsense",
+    "leader_skill": 0.797,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.773,
+    "leader": "stormsense",
+    "leader_skill": 0.773,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "VIMS": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.91,
+    "leader": "stormsense",
+    "leader_skill": 0.91,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-10T12Z",
+    "ready": true,
+    "skill": 0.895,
+    "leader": "stormsense",
+    "leader_skill": 0.895,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WACH": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-02T06Z",
+    "ready": true,
+    "skill": 0.899,
+    "leader": "stormsense",
+    "leader_skill": 0.899,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-11T18Z",
+    "ready": true,
+    "skill": 0.884,
+    "leader": "nws",
+    "leader_skill": 0.884,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "petss",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.874,
+    "leader": "nws",
+    "leader_skill": 0.876,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WADC": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.882,
+    "leader": "stormsense",
+    "leader_skill": 0.882,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-04T12Z",
+    "ready": true,
+    "skill": 0.868,
+    "leader": "stormsense",
+    "leader_skill": 0.868,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-07T12Z",
+    "ready": true,
+    "skill": 0.844,
+    "leader": "stormsense",
+    "leader_skill": 0.844,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WCKV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-27T12Z",
+    "ready": true,
+    "skill": 0.819,
+    "leader": "stormsense",
+    "leader_skill": 0.819,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-03T06Z",
+    "ready": true,
+    "skill": 0.781,
+    "leader": "stormsense",
+    "leader_skill": 0.781,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-12T00Z",
+    "ready": true,
+    "skill": 0.756,
+    "leader": "stormsense",
+    "leader_skill": 0.756,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WHLH": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.71,
+    "leader": "stormsense",
+    "leader_skill": 0.71,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T12Z",
+    "ready": true,
+    "skill": 0.645,
+    "leader": "stormsense",
+    "leader_skill": 0.645,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.677,
+    "leader": "stormsense",
+    "leader_skill": 0.677,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WMPT": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.866,
+    "leader": "stormsense",
+    "leader_skill": 0.866,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-09T06Z",
+    "ready": true,
+    "skill": 0.852,
+    "leader": "stormsense",
+    "leader_skill": 0.852,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-10T18Z",
+    "ready": true,
+    "skill": 0.827,
+    "leader": "stormsense",
+    "leader_skill": 0.827,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WNMV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-07T06Z",
+    "ready": true,
+    "skill": 0.832,
+    "leader": "stormsense",
+    "leader_skill": 0.832,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-08T06Z",
+    "ready": true,
+    "skill": 0.784,
+    "leader": "stormsense",
+    "leader_skill": 0.784,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-09T18Z",
+    "ready": true,
+    "skill": 0.712,
+    "leader": "stormsense",
+    "leader_skill": 0.712,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WRDV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-26T18Z",
+    "ready": true,
+    "skill": 0.888,
+    "leader": "stormsense",
+    "leader_skill": 0.888,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-29T06Z",
+    "ready": true,
+    "skill": 0.816,
+    "leader": "stormsense",
+    "leader_skill": 0.816,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-30T18Z",
+    "ready": true,
+    "skill": 0.807,
+    "leader": "stormsense",
+    "leader_skill": 0.807,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WRSV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.851,
+    "leader": "stormsense",
+    "leader_skill": 0.851,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.811,
+    "leader": "stormsense",
+    "leader_skill": 0.811,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-15T12Z",
+    "ready": true,
+    "skill": 0.805,
+    "leader": "stormsense",
+    "leader_skill": 0.805,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WRVV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-11-13T12Z",
+    "ready": true,
+    "skill": 0.871,
+    "leader": "stormsense",
+    "leader_skill": 0.871,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.847,
+    "leader": "stormsense",
+    "leader_skill": 0.847,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "WSPV": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-12-03T00Z",
+    "ready": true,
+    "skill": 0.86,
+    "leader": "stormsense",
+    "leader_skill": 0.86,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "nws",
+    "since": "2026-12-06T18Z",
+    "ready": true,
+    "skill": 0.832,
+    "leader": "stormsense",
+    "leader_skill": 0.832,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-11-27T06Z",
+    "ready": true,
+    "skill": 0.837,
+    "leader": "stormsense",
+    "leader_skill": 0.837,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  },
+  "YRCG": {
+   "0-12": {
+    "member": "stormsense",
+    "since": "2026-11-12T18Z",
+    "ready": true,
+    "skill": 0.909,
+    "leader": "stormsense",
+    "leader_skill": 0.909,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "12-36": {
+    "member": "stormsense",
+    "since": "2026-12-11T06Z",
+    "ready": true,
+    "skill": 0.893,
+    "leader": "stormsense",
+    "leader_skill": 0.893,
+    "challenger": NaN,
+    "challenger_updates": 0
+   },
+   "36-72": {
+    "member": "stormsense",
+    "since": "2026-12-06T12Z",
+    "ready": true,
+    "skill": 0.885,
+    "leader": "stormsense",
+    "leader_skill": 0.885,
+    "challenger": NaN,
+    "challenger_updates": 0
+   }
+  }
+ },
+ "ready_stations": [
+  "ALEV",
+  "ARPV",
+  "AXTV",
+  "BBIV",
+  "BCMV",
+  "BISH",
+  "BKNV",
+  "BLDM",
+  "BLYV",
+  "BMCV",
+  "BPAD",
+  "BRDH",
+  "CBBT",
+  "CHIV",
+  "CHVM",
+  "CNRC",
+  "CRSM",
+  "DAHL",
+  "DPCV",
+  "ELGV",
+  "ELZV",
+  "EREV",
+  "EZMV",
+  "FEDV",
+  "FTMV",
+  "GTND",
+  "HHMH",
+  "HMNV",
+  "HPKV",
+  "HPPV",
+  "HRBB",
+  "HRBF",
+  "HRBT",
+  "HRCS",
+  "HRDP",
+  "HREC",
+  "HRLY",
+  "HRNW",
+  "HRSP",
+  "HRSW",
+  "HRWC",
+  "IHDM",
+  "JLMV",
+  "JPHV",
+  "JSFV",
+  "KIPT",
+  "KMNV",
+  "LABV",
+  "LCEV",
+  "LENM",
+  "LEWI",
+  "LHNV",
+  "LONV",
+  "LRBV",
+  "LSPV",
+  "LTCV",
+  "MNPT",
+  "NMCV",
+  "NMDV",
+  "NPHP",
+  "NPLC",
+  "NPSC",
+  "NPSK",
+  "NPSR",
+  "NRSV",
+  "ONAV",
+  "PCCV",
+  "PRLL",
+  "PRTV",
+  "RAPV",
+  "RESV",
+  "RGIV",
+  "RICV",
+  "RPLP",
+  "SAXV",
+  "SGSM",
+  "SLIM",
+  "SLRV",
+  "SMSV",
+  "SWPT",
+  "THAV",
+  "TPLD",
+  "USLN-X",
+  "VACB",
+  "VACL",
+  "VALI",
+  "VALM",
+  "VASP",
+  "VAWC",
+  "VIMS",
+  "WACH",
+  "WADC",
+  "WCKV",
+  "WHLH",
+  "WMPT",
+  "WNMV",
+  "WRDV",
+  "WRSV",
+  "WRVV",
+  "WSPV",
+  "YRCG"
+ ]
+}

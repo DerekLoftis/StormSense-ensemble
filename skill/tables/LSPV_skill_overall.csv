@@ -1,0 +1,2 @@
+forecast,period,ss_skill,r2,bias_ft,mae_ft,rmse_ft,scores
+NWM coastal (short range),0-12 h,0.645,0.795,0.066,0.355,0.43,2
