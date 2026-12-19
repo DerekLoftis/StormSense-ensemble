@@ -1,0 +1,9 @@
+forecast,period,ss_skill,r2,bias_ft,mae_ft,rmse_ft,scores
+StormSense Latest (published),0-72 h,0.785,0.906,0.005,0.22,0.257,39
+StormSense model,0-72 h,0.781,0.912,-0.018,0.226,0.259,39
+StormSense model (uncorrected),0-72 h,0.781,0.911,-0.019,0.226,0.259,39
+NWS P-ETSS,0-72 h,0.749,0.855,0.018,0.255,0.306,39
+NOAA CBOFS,0-42 h,0.677,0.856,0.033,0.295,0.348,39
+Astronomical tide only,0-72 h,0.564,0.571,0.259,0.48,0.578,39
+Tide + persistence,0-72 h,0.564,0.627,0.296,0.494,0.596,39
+VIMS Tidewatch,0-30 h,0.283,0.054,-0.115,0.799,0.919,40
