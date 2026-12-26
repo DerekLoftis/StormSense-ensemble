@@ -1,0 +1,10 @@
+forecast,period,ss_skill,high_waters,peak_error_ft,peak_abs_error_ft,timing_error_min,timing_abs_error_min,action_hit,action_miss,action_fa,minor_hit,minor_miss,minor_fa,moderate_hit,moderate_miss,moderate_fa,major_hit,major_miss,major_fa
+Tide + persistence,0-72 h,0.772,228,0.222,0.428,-8,17,0,0,0,0,0,0,0,0,0,0,0,0
+VIMS Tidewatch,0-30 h,0.748,94,-0.165,0.393,7,20,0,0,0,0,0,0,0,0,0,0,0,0
+NWM coastal (short range),0-12 h,0.726,34,-0.204,0.214,13,19,0,0,0,0,0,0,0,0,0,0,0,0
+Astronomical tide only,0-72 h,0.724,228,0.358,0.484,-9,17,0,0,0,0,0,0,0,0,0,0,0,0
+NWM coastal (medium range),0-72 h,0.706,228,-0.275,0.355,10,25,0,0,0,0,0,0,0,0,0,0,0,0
+StormSense model (uncorrected),0-72 h,0.693,228,-0.265,0.39,7,20,0,0,0,0,0,0,0,0,0,0,0,0
+StormSense model,0-72 h,0.693,228,-0.262,0.389,7,20,0,0,0,0,0,0,0,0,0,0,0,0
+StormSense Latest (published),0-72 h,0.684,228,-0.271,0.396,7,20,0,0,0,0,0,0,0,0,0,0,0,0
+NWS P-ETSS,0-72 h,0.594,228,-0.052,0.515,-37,39,0,0,0,0,0,0,0,0,0,0,0,0

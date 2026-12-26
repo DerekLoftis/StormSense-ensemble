@@ -1,0 +1,15 @@
+forecast,period,ss_skill,high_waters,peak_error_ft,peak_abs_error_ft,timing_error_min,timing_abs_error_min,action_hit,action_miss,action_fa,minor_hit,minor_miss,minor_fa,moderate_hit,moderate_miss,moderate_fa,major_hit,major_miss,major_fa
+NOAA STOFS-2D-Global,0-72 h,0.852,281,0.19,0.441,-11,49,0,14,0,0,0,0,0,0,0,0,0,0
+VIMS Tidewatch,0-30 h,0.847,123,0.216,0.51,1,52,1,9,0,0,0,0,0,0,0,0,0,0
+StormSense Latest (published),0-72 h,0.839,281,0.14,0.479,-8,48,0,14,0,0,0,0,0,0,0,0,0,0
+NOAA CBOFS,0-36 h,0.829,146,0.184,0.499,-4,50,1,10,0,0,0,0,0,0,0,0,0,0
+StormSense model (uncorrected),0-72 h,0.826,281,0.127,0.48,-9,46,0,14,0,0,0,0,0,0,0,0,0,0
+StormSense model,0-72 h,0.826,281,0.128,0.48,-9,46,0,14,0,0,0,0,0,0,0,0,0,0
+Tide + persistence,0-72 h,0.826,281,0.5,0.64,-14,47,0,14,0,0,0,0,0,0,0,0,0,0
+NWM coastal (medium range),0-72 h,0.825,281,0.015,0.536,-5,52,0,14,0,0,0,0,0,0,0,0,0,0
+Astronomical tide only,0-72 h,0.792,281,0.612,0.7,-14,47,4,10,0,0,0,0,0,0,0,0,0,0
+NOAA STOFS-3D-Atlantic,0-69 h,0.787,262,0.2,0.479,0,49,8,4,4,0,0,2,0,0,0,0,0,0
+NWS P-ETSS,0-72 h,0.768,281,0.136,0.527,-14,46,0,14,0,0,0,0,0,0,0,0,0,0
+NWM coastal (short range),0-6 h,0.752,30,0.226,0.598,22,62,0,2,0,0,0,0,0,0,0,0,0,0
+NWS official forecast,0-66 h,0.747,259,0.187,0.575,-22,54,0,14,8,0,0,0,0,0,0,0,0,0
+NWS ETSS,0-72 h,0.738,281,0.136,0.585,-10,51,0,14,0,0,0,0,0,0,0,0,0,0
